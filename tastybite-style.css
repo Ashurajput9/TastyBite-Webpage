@@ -1,0 +1,270 @@
+
+body{
+   background-color: black;
+}
+
+/* navbar section start from here  */
+#first-div{
+    display: flex;
+}
+
+      #logo{
+         height: 40px;
+         width: 40px;
+         position: relative;
+         left: 70px;
+         border-radius: 50px;
+      }
+      #tasty{
+          font-size: 30px;
+          font-weight: 600;
+          color: white;
+          margin-left: 80px;
+      }
+      #bite{
+          font-size: 30px;
+          font-weight: 700;
+          color: #F4B400;
+      }
+      #nav{
+        color: white;
+        margin-left: 600px;
+        margin-top: 10px;
+      }
+      .navbar{
+        margin-right: 40px;
+      }
+      #order-now{
+        height: 40px;
+        width: 120px;
+        border-radius: 10px;
+        background-color: #F4B400;
+        font-weight: 800;
+      }
+
+/* good food good mood text div section start from here  */
+
+#tastybite-bg{
+    height: 340px;
+    width: 1330px;
+}
+#second-div{
+    color: white;
+}
+     #welcome-text{
+        position: absolute;
+        top: 120px;
+        left: 20px;
+        font-family: "Allura",cursive;
+        color: #F4B400;
+        font-size: 20px;
+        margin-left: 60px;
+     }
+     #good-food-text{
+        position: absolute;
+        top: 120px;
+        font-size: 60px;
+        margin-left: 60px;
+     }
+     #good-mood-text{
+        position: absolute;
+        top: 180px;
+        font-size: 60px;
+        margin-left: 60px;
+     }
+     #delicious-text{
+        position: absolute;
+        top: 280px;
+        margin-left: 60px;
+     }
+     #explore-menu{
+        position: absolute;
+        top: 350px;
+        background-color: #F4B400;
+        height: 40px;
+        width: 130px;
+        border-radius: 5px;
+        margin-left: 60px;
+        font-weight: 800;
+     }
+
+/* Popular items div section start from here */
+
+#third-div{
+   background-color: rgb(172, 189, 181);
+   height: 320px;
+   display: flex;
+}
+     #popular-items-text{
+        position: absolute;
+        margin-left: 550px;
+        margin-top: 10px;
+     }
+
+     #burger-div{
+         height: 190px;
+         width: 360px;
+         background-color: white;
+         border-radius: 5px;
+         display: flex;
+         margin-top: 80px;
+         margin-left: 40px;
+     }
+     #burger-pic{
+         height: 180px;
+         width: 180px;
+         border-radius: 5px;
+         margin-top: 4px;
+         margin-left: 4px;
+     }
+     #cheese-burger-text{
+         margin-top: 10px;
+         margin-left: 12px;
+     }
+     #burger-p-text{
+         margin-top: 40px;
+         margin-left: -120px;
+     }
+     #price1{
+         margin-top: 110px;
+         margin-left: -150px;
+     }
+     #button1{
+         margin-top: 150px;
+         margin-left: -50px;
+         background-color: #F4B400;
+         border-radius: 5px;
+         height: 35px;
+         width: 120px;
+         font-weight: 600;
+     }
+
+     #pizza-div{
+         height: 190px;
+         width: 360px;
+         background-color: white;
+         border-radius: 5px;
+         display: flex;
+         margin-top: 80px;
+         margin-left: 60px;
+     }
+             #pizza-pic{
+                  height: 180px;
+                  width: 180px;
+                  border-radius: 5px;
+                  margin-top: 4px;
+                  margin-left: 4px;
+             }
+             #pizza-text{
+                  margin-top: 10px;
+                  margin-left: 12px;
+             }
+             #pizza-p-text{
+                   margin-top: 40px;
+                   margin-left: -75px;
+             }
+             #price2{
+                   margin-top: 110px;
+                   margin-left: -120px;
+             }
+             #button2{
+                   margin-top: 150px;
+                   margin-left: -50px;
+                   background-color: #F4B400;
+                   border-radius: 5px;
+                   height: 35px;
+                   width: 120px;
+                   font-weight: 600;
+             }
+      
+      #pasta-div{
+         height: 190px;
+         width: 360px;
+         background-color: white;
+         border-radius: 5px;
+         display: flex;
+         margin-top: 80px;
+         margin-left: 60px;
+      }    
+               #pasta-pic{
+                  height: 180px;
+                  width: 180px;
+                  border-radius: 5px;
+                  margin-top: 4px;
+                  margin-left: 4px;
+               }
+               #pasta-text{
+                  margin-top: 10px;
+                  margin-left: 12px;
+               }
+               #pasta-p-text{
+                  margin-top: 40px;
+                  margin-left: -150px;
+               }
+               #price3{
+                  margin-top: 110px;
+                  margin-left: -145px;
+               }
+               #button3{
+                  margin-top: 150px;
+                  margin-left: -50px;
+                  background-color: #F4B400;
+                  border-radius: 5px;
+                  height: 35px;
+                  width: 120px;
+                  font-weight: 600;
+               }
+
+/* footer section start from here */
+/* footer section start from here */
+
+#footer-div{
+    height: 200px; 
+    width: 1335px; 
+    background-color: #1E1B1B;
+    display: flex;
+}
+       #about-us{
+             color: #F4B400;
+             margin-left: 60px;
+       }
+       #quick-links{
+             color: #F4B400;
+             margin-left: 70px;
+       }
+       #contact-us{
+             color: #F4B400;
+             margin-left: 100px;
+       }
+       #followus-text{
+        color: #F4B400;
+        margin-left: 120px;
+       }
+       .footer-p1{
+        color: grey;
+       }
+
+
+
+#Get-in-Touch-text{
+        color: #F4B400;
+        margin-left: 100px;
+        margin-top: 2px;
+       }
+                  .icons-img{
+                       height: 20px;
+                       width: 20px;
+                       border-radius: 50%;
+                       background-color: white;
+                       margin-top: 10px;
+                       margin-left: 7px;
+                  }
+
+
+
+/* last line start from here  */
+
+#lastline-text{
+      text-align: center;
+      color: white;
+}
